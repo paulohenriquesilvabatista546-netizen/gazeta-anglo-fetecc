@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gazeta Anglo - Cosmópolis</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #0d47a1;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 4px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #1565c0;
+    }
+
+    #conteudo {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    }
+
+    #conteudo h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #0d47a1;
+    }
+
+    #conteudo p {
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eaeaea;
+      color: #555;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 700px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gazeta Anglo - Cosmópolis</h1>
+    <nav>
+      <ul>
+        <li><a href="#" id="esporte">Esporte</a></li>
+        <li><a href="#" id="tecnologia">Tecnologia</a></li>
+        <li><a href="#" id="fetecc">FETECC</a></li>
+        <li><a href="#" id="cultura">Cultura</a></li>
+        <li><a href="#" id="cidade">Cidade</a></li>
+        <li><a href="#" id="policia">Polícia</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="conteudo">
+    <p>Bem-vindo à <strong>Gazeta Anglo</strong>. Selecione um tema acima para visualizar as notícias.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 Gazeta Anglo - Todos os direitos reservados.
+  </footer>
+
+  <script>
+    function atualizarConteudo(tema) {
+      const conteudo = document.getElementById('conteudo');
+      let html = '';
+
+      if (tema === 'esporte') {
+        html = `
+          <h2>Esporte: um aliado da saúde, da educação e da inclusão social</h2>
+          <p><strong>(A importância dos esportes na vida da população)</strong></p>
+          <p>O esporte, além de ser uma prática de lazer e competição, tem sido um dos principais aliados para a saúde física e mental da população.</p>
+          <p>Estudos recentes apontam que a prática regular de atividades físicas/esportivas pode reduzir em até 40% o risco de doenças cardiovasculares, melhorar a concentração, previne o sedentarismo e também previne quadros de ansiedade e depressão.</p>
+          <p>Nas escolas, o esporte tem o desempenho fundamental na formação das crianças e dos jovens. Professores destacam que a prática de esportes ajuda no desenvolvimento da disciplina, do trabalho em equipe e do respeito às regras.</p>
+          <p>Além disso, projetos sociais que utilizam o esporte como ferramenta de inclusão têm transformado comunidades em todo o país. Crianças e adolescentes em situação de fragilidade encontram nos campos e nas quadras uma oportunidade de crescimento, se afastando da violência e ampliando suas perspectivas de futuro.</p>
+          <p>Especialistas mostram que, seja no alto rendimento, nas escolas ou em ações comunitárias, o esporte e as atividades físicas deve ser visto como uma política pública essencial. O incentivo de praticar esportes é investir na saúde, cidadania, e uma boa qualidade de vida para toda a sociedade.</p>
+          <p>Em Cosmópolis, tem vários projetos de esportes, incluem também o Ginásio de Esportes, que oferece atividades esportivas, como vôlei, futsal, handball entre outros esportes e é gratuito, pois é oferecido pela prefeitura de Cosmópolis; no ginásio de esportes também ocorre campeonatos esportivos e também de bicecross.</p>
+        `;
+      } else if (tema === 'cidade') {
+        html = `
+          <h2>Banco Comunitário de Cadeiras de Rodas e Afins</h2>
+          <p>O vereador Ricardo Guimarães apresentou um projeto de lei que pode facilitar a vida de pessoas com deficiência, mobilidade reduzida ou acamadas. A proposta cria o Banco Comunitário de Cadeiras de Rodas e Afins, que vai oferecer gratuitamente, em regime de empréstimo, equipamentos de locomoção como cadeiras de rodas, muletas, bengalas e andadores.</p>
+          <p>Os itens serão obtidos por meio de doações de pessoas, empresas, órgãos públicos e campanhas comunitárias. Uma secretaria ficará responsável por receber, organizar e distribuir os equipamentos, além de incentivar novas doações.</p>
+          <p>O acesso será simples: basta um cadastro gratuito. O prazo de uso inicial será de um ano, com possibilidade de renovação. Para garantir o funcionamento do banco, Guimarães destinará sua Emenda Impositiva de 2026.</p>
+          <p>O projeto será lido na sessão desta terça-feira (23) e, após discussão, seguirá o trâmite legislativo. Se aprovado, será encaminhado ao Executivo para sanção.</p>
+        `;
+      } else if (tema === 'policia') {
+        html = `
+          <h2>Novos Seguranças de Cosmópolis</h2>
+          <p>Menino de 14 anos entrevista novos policiais.</p>
+          <p>Toda força de segurança pública precisa passar por um concurso público, que inclui etapas como provas objetivas, TAF (teste de aptidão física), teste psicológico e IS (investigação social). O curso leva cerca de seis meses em um turno de 12 horas, com o objetivo de capacitar cada guarda para atender à população e estar preparado para enfrentar os riscos.</p>
+          <p>Nós temos um sistema de inteligência que mapeia a cidade e direciona as viaturas para as áreas com mais crimes, garantindo uma atuação mais eficiente e preventiva.</p>
+        `;
+      } else if (tema === 'tecnologia') {
+        html = `
+          <h2>FETEC 2025: 25 anos de criatividade e aprendizado</h2>
+          <p>Na escola, Meu Colégio – Anglo acontecerá a FETECC (Feira Tecnológica, Científica e Cultural), um evento que ocorre há 25 anos e é organizado pelos professores e alunos do colégio. A FETECC irá acontecer no dia 18 de outubro, um sábado.</p>
+          <p>A FETECC desse ano tem como tema principal “Juntos construímos o amanhã”, trazendo assuntos como “o uso excessivo de telas”, “malefícios e benefícios das IAS”, entre outros temas interessantes e inovadores.</p>
+          <p>Durante a feira, os visitantes poderão conhecer projetos científicos e tecnológicos, além de assistir a apresentações preparadas pelas turmas. Cada espaço da escola ganha ideias diferentes, mostrando o esforço e dedicação dos alunos.</p>
+          <p>Mais do que trabalhos escolares, a FETECC é uma oportunidade de compartilhar conhecimento. Pais, colegas e visitantes são convidados a aproveitar o evento e se encantar com a criatividade dos projetos.</p>
+          <p>“É muito legal ver como cada grupo se une. A cada ano surgem ideias novas que são diferentes do comum fazendo o público se interessar”, comenta uma aluna do colégio.</p>
+          <p><strong>Serviço:</strong><br>📍 Colégio Anglo<br>📅 18 de outubro (sábado)<br>🕘 15:00 às 20:00</p>
+        `;
+      } else if (tema === 'fetecc') {
+        // mesma notícia de FETECC, mas em aba separada
+        html = `
+          <h2>FETECC 2025: Feira Tecnológica, Científica e Cultural</h2>
+          <p>Na escola, Meu Colégio – Anglo acontecerá a FETECC (Feira Tecnológica, Científica e Cultural), um evento que ocorre há 25 anos e é organizado pelos professores e alunos do colégio. A FETECC irá acontecer no dia 18 de outubro, um sábado.</p>
+          <p>O tema deste ano é “Juntos construímos o amanhã”, trazendo assuntos como “o uso excessivo de telas”, “malefícios e benefícios das IAS”, entre outros temas inovadores.</p>
+          <p>Durante a feira, os visitantes poderão conhecer projetos científicos e tecnológicos, além de assistir a apresentações preparadas pelas turmas. Cada espaço da escola ganha ideias diferentes, mostrando o esforço e dedicação dos alunos.</p>
+          <p>Mais do que trabalhos escolares, a FETECC é uma oportunidade de compartilhar conhecimento. Pais, colegas e visitantes são convidados a aproveitar o evento e se encantar com a criatividade dos projetos.</p>
+          <p>“É muito legal ver como cada grupo se une. A cada ano surgem ideias novas que são diferentes do comum fazendo o público se interessar”, comenta uma aluna do colégio.</p>
+          <p><strong>Serviço:</strong><br>📍 Colégio Anglo<br>📅 18 de outubro (sábado)<br>🕘 15:00 às 20:00</p>
+        `;
+      } else {
+        html = `<p>Em breve, novas notícias nesta seção.</p>`;
+      }
+
+      conteudo.innerHTML = html;
+    }
+
+    document.getElementById('esporte').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('esporte'); });
+    document.getElementById('tecnologia').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('tecnologia'); });
+    document.getElementById('fetecc').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('fetecc'); });
+    document.getElementById('cultura').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('cultura'); });
+    document.getElementById('cidade').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('cidade'); });
+    document.getElementById('policia').addEventListener('click', e => { e.preventDefault(); atualizarConteudo('policia'); });
+  </script>
+</body>
+</html>
